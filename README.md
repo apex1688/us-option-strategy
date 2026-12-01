@@ -1,9 +1,9 @@
-# 🍊 大橙子推荐的美股 Option 策略
+# 🍊 zgysgx 推荐的美股 Option 策略
 
 **Sell Put 抄底排行榜** —— 像巴菲特、段永平一样，用卖出现金担保 Put 的方式抄底优质美股。
 
 🌐 网站：https://0xverybigorange.github.io/us-option-strategy/
-🐦 作者：[@0xVeryBigOrange](https://x.com/0xVeryBigOrange)
+🐦 作者：[@zgysgx](https://x.com/zgysgx)
 
 ## 理念
 Sell Put 的核心，是你本来就想在这个价格买这只股票；权利金只是顺便收的，用来降低抄底成本。不想持有的股票，年化再高也别卖。现金担保，不加杠杆。
